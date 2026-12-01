@@ -28,7 +28,7 @@
     'about.p2': 'Through hackathons and team projects, I have communicated and collaborated with a wide range of teammates, growing further as an engineer by identifying problems and solving them together. I am also studying new engineering paradigms such as AI agents, harness engineering, and AX, with a deep interest in applying AI in many different ways and using it to solve problems.',
     'about.edu.school': '<strong>Kookmin University School of Computer Science</strong> (Expected graduation: Feb 2027)',
     'about.edu.minor': 'Minor · Information Technology',
-    'about.edu.period': 'Mar 2022 – Present',
+    'about.edu.period': 'Mar 2024 – Present',
     'about.cert.opicDate': 'Aug 2026',
     'about.cert.awsDate': 'Jan 2026',
     'about.cert.license': '<strong>Driver\'s License (Class 2 Ordinary)</strong>',
