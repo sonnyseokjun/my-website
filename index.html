@@ -166,10 +166,10 @@
           <h3 data-i18n="p1.name">DART-AI</h3>
           <div class="project-sub" data-i18n="p1.sub">DART 전자공시 AI 요약 서비스</div>
           <div class="block-label" data-i18n="projects.problemLabel">풀어낸 문제</div>
-          <p class="problem" data-i18n="p1.problem">관심 기업의 공시는 전자공시시스템(DART)에 계속 올라오지만, 길고 전문적인 원문을 일일이 확인하기는 어렵습니다. 관심 기업을 선택하면 새로 올라오는 공시를 수집해 LLM으로 쉽고 빠르게 요약해 제공하는 서비스를 만들었고, 카카오 로그인을 붙여 실서비스로 배포·운영하고 있습니다. 수집 → 원문 조회 → 요약 배치 파이프라인으로 공시 노출 지연을 24시간에서 21초로 줄였고, 요청된 공시만 1회 요약·재사용하는 구조와 월 AI 예산 상한으로 LLM 비용을 통제했습니다.</p>
+          <p class="problem" data-i18n="p1.problem">관심 기업의 공시는 전자공시시스템(DART)에 계속 올라오지만, 길고 전문적인 원문을 일일이 확인하기는 어렵습니다. 관심 기업을 선택하면 새로 올라오는 공시를 수집해 LLM으로 쉽고 빠르게 요약해 제공하는 서비스를 만들었고, 카카오 로그인을 붙여 실서비스로 배포·운영하고 있습니다. 수집 → 원문 조회 → 요약 배치 파이프라인으로 공시 노출 지연을 24시간에서 약 1분 20초로 줄였고, 요청된 공시만 1회 요약·재사용하는 구조와 월 AI 예산 상한으로 LLM 비용을 통제했습니다.</p>
           <div class="block-label" data-i18n="projects.didLabel">내가 한 것</div>
           <ul class="did-list" data-i18n="p1.did">
-            <li>DART OpenAPI 수집 → 원문 조회 → LLM 요약 배치 파이프라인 설계 (공시 노출 지연 24시간 → 21초)</li>
+            <li>DART OpenAPI 수집 → 원문 조회 → LLM 요약 배치 파이프라인 설계 (공시 노출 지연 24시간 → 약 1분 20초)</li>
             <li>요청된 공시만 1회 요약·재사용하고 월 AI 예산 상한을 두어 LLM 비용 제어 (요약 1건당 약 $0.02)</li>
             <li>Docker Compose + Caddy(HTTPS)로 AWS Lightsail 배포, S3 일일 백업 및 모니터링 대시보드·알림 구축</li>
             <li>Claude Code 하네스(에이전트 5종 · hooks) 기반 AI 네이티브 개발 (테스트 638개 전체 PASS)</li>
@@ -213,11 +213,11 @@
           <h3 data-i18n="p3.name">Reading</h3>
           <div class="project-sub" data-i18n="p3.sub">Harness Engineering으로 개발한 AI 도서 추천 · 정보 통합 서비스</div>
           <div class="block-label" data-i18n="projects.problemLabel">풀어낸 문제</div>
-          <p class="problem" data-i18n="p3.problem">"어떤 책을 읽을까?"라는 고민에 GPT-4o가 취향(장르·분위기·난이도)을 분석해 맞춤 도서 5권을 추천합니다. 온라인 서점 4곳의 최저가 비교와 서울시 공공도서관 위치 조회까지 한 플랫폼에서 제공합니다. 핵심은 구현 방식으로, AI 에이전트 3인 팀(Architect · Developer · QA)이 4단계 자동화 파이프라인으로 Django 앱 4개를 직접 설계·개발·테스트했습니다.</p>
+          <p class="problem" data-i18n="p3.problem">"어떤 책을 읽을까?"라는 고민에 GPT-4o가 취향(장르·분위기·난이도)을 분석해 맞춤 도서 5권을 추천합니다. 네이버 API 기반 도서 최저가 조회와 온라인 서점 4곳 링크, 서울시 공공도서관 위치 조회까지 한 플랫폼에서 제공합니다. 핵심은 구현 방식으로, AI 에이전트 3인 팀(Architect · Developer · QA)이 4단계 자동화 파이프라인으로 Django 앱 4개를 직접 설계·개발·테스트했습니다.</p>
           <div class="block-label" data-i18n="projects.didLabel">내가 한 것</div>
           <ul class="did-list" data-i18n="p3.did">
             <li>Harness Engineering 파이프라인 설계 오케스트레이터 · 에이전트 3종 · 스킬 3종 구축</li>
-            <li>GPT-4o 연동 도서 추천 API 및 네이버 API 기반 서점 가격 비교 기능 구현</li>
+            <li>GPT-4o 연동 도서 추천 API 및 네이버 API 기반 도서 최저가 조회와 온라인 서점 4곳 링크 제공 기능 구현</li>
             <li>전체 아키텍처 설계 · 문서화 (CLAUDE.md, harness.md, API 명세서)</li>
             <li>GitHub Actions CI / pre-commit 품질 게이트 구성 (테스트 29개 전체 PASS)</li>
           </ul>
@@ -365,7 +365,7 @@
   <div class="wrap" data-i18n="footer">© 2026 김석준 · Built with HTML · CSS · Vanilla JS</div>
 </footer>
 
-<script src="./i18n.js?v=3"></script>
+<script src="./i18n.js?v=4"></script>
 <script src="./script.js?v=2"></script>
 </body>
 </html>
